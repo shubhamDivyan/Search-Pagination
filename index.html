@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PostSphere — JSONPlaceholder Feed Explorer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>PostSphere</h1>
+<p>JSONPlaceholder Feed Explorer</p>
+</header>
+
+
+<section class="controls">
+<input id="searchInput" type="text" placeholder="Search posts..." />
+<select id="searchMode">
+<option value="full">Full Text</option>
+<option value="title">Title Only</option>
+<option value="fuzzy">Fuzzy</option>
+</select>
+
+
+<div class="transformers">
+<label><input type="checkbox" id="longPosts" /> Highlight long posts</label>
+<label><input type="checkbox" id="hideUser" /> Hide User ID = 1</label>
+<label><input type="checkbox" id="groupByUser" /> Group by User</label>
+<label><input type="checkbox" id="sortByComments" /> Sort by comment count</label>
+</div>
+</section>
+
+
+<section id="feed" class="feed"></section>
+
+
+<section class="pagination">
+<button id="prevBtn">Prev</button>
+<span id="pageInfo"></span>
+<button id="nextBtn">Next</button>
+</section>
+
+
+<div id="modal" class="modal hidden">
+<div class="modal-content">
+<span id="closeModal">✖</span>
+<div id="modalBody"></div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
